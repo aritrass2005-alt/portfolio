@@ -16,3 +16,6 @@ A two-role (admin/customer) canteen ordering portal for college projects.
 - `login.php`, `register.php`
 - Admin: `admin_dashboard.php`, `manage_menu.php`, `view_orders.php`, `reports.php`
 - Customer: `menu.php`, `cart.php`, `my_orders.php`
+
+## Additional Documentation
+- `docs/social_media_blueprint.md` contains a full, production-oriented architecture and implementation blueprint for a PHP + MySQL social media platform (authentication, profiles, posts/media, reactions/comments, search ranking, NSFW/SFW separation, moderation, security, and deployment guidance).
